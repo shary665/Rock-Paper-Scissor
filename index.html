@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper & Scissor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="score">
+      <h4>Player Score: <Span id="player-score">0</Span></h4>
+      <h4>CPU Score: <Span id="cpu-score">0</Span></h4>
+    </div>
+    <div class="moves-info">
+      <span class="user_result">
+        <img src="./images/rock.png" alt="">
+      </span>
+      <span class="cpu_result">
+        <img src="./images/rock.png" alt="">
+      </span>
+    </div>
+    <p class="result-info">Start Game</p>
+    <div class="select-move">
+      <div class="move" id="Rock">
+        <img src="./images/rock.png" alt="">
+        <h5>Rock</h5>
+      </div>
+      <div class="move" id="Paper">
+        <img src="./images/paper.png" alt="">
+        <h5>Paper</h5>
+      </div>
+      <div class="move" id="Scissors">
+        <img src="./images/scissors.png" alt="">
+        <h5>Scissors</h5>
+      </div>
+    </div>
+    <div class="btn-div"> 
+      <Button class="clear btn">
+        Clear
+      </Button>
+      <Button class="auto-play btn">
+        Auto Play
+      </Button>
+    </div>
+
+  </div>
+</body>
+<script src="script.js"></script>
+
+</html>
